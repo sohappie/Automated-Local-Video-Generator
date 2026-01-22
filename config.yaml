@@ -1,0 +1,67 @@
+# YouTube Video Generator Configuration
+
+# News Sources
+news:
+  categories:
+    - technology
+    - science
+    - business
+  max_articles: 10
+  language: en
+  country: us
+
+# RAG Configuration
+rag:
+  embedding_model: "all-MiniLM-L6-v2"  # Fast and efficient
+  top_k: 5  # Number of relevant articles to retrieve
+  chunk_size: 500
+
+# LLM Configuration
+llm:
+  temperature: 0.7
+  max_tokens: 2000
+  system_prompt: |
+    You are a professional YouTube scriptwriter. Create engaging, informative scripts 
+    that are 60-120 seconds long when spoken. Include a catchy hook, clear sections, 
+    and a call-to-action. Format with clear paragraphs for voiceover.
+
+# Video Configuration
+video:
+  resolution: [1920, 1080]
+  fps: 30
+  background_music: false  # Set to true if you add background music
+  subtitle_enabled: true
+  subtitle_style:
+    fontsize: 48
+    color: white
+    stroke_color: black
+    stroke_width: 2
+
+# Media Configuration
+media:
+  images_per_video: 5
+  videos_per_video: 3
+  image_duration: 4  # seconds per image
+  video_duration: 6  # seconds per video clip
+  transition_duration: 0.5
+
+# TTS Configuration
+tts:
+  voice: "en-US-AriaNeural"  # Microsoft Edge TTS voice
+  rate: "+0%"  # Speed adjustment
+  pitch: "+0Hz"
+
+# YouTube Upload
+youtube:
+  title_template: "{topic} - Latest News & Insights"
+  description_template: |
+    {script_summary}
+    
+    #technology #news #insights #trending
+  category: 28  # Science & Technology
+  privacy_status: "private"  # Options: public, private, unlisted
+  tags:
+    - technology
+    - news
+    - trending
+    - insights

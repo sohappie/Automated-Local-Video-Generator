@@ -1,0 +1,34 @@
+# Core dependencies
+openai>=1.12.0  # For LMStudio API (OpenAI-compatible)
+requests>=2.31.0  # For API calls
+python-dotenv>=1.0.0  # For environment variables
+
+# RAG and embeddings
+sentence-transformers>=2.3.1  # For embeddings
+faiss-cpu  # Vector database (latest version)
+numpy>=1.24.0
+pandas>=2.0.0
+
+# News and web scraping
+feedparser>=6.0.0  # For RSS feeds
+beautifulsoup4>=4.12.0  # For web scraping
+lxml>=5.0.0
+
+# Media handling
+moviepy>=1.0.3  # Video creation
+Pillow>=10.0.0  # Image processing
+opencv-python>=4.8.0  # Video processing
+
+# Text-to-speech
+edge-tts>=6.1.0  # Free Microsoft TTS
+
+# YouTube API
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+
+# Utilities
+pyyaml>=6.0.0  # Configuration
+tqdm>=4.66.0  # Progress bars
+colorama>=0.4.6  # Colored terminal output
+pydub>=0.25.1  # Audio processing
